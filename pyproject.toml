@@ -1,0 +1,6 @@
+[project]
+name = "servidor-mcp-python-claude-code"
+version = "0.1.0"
+description = "Servidor MCP de ejemplo para Claude Code"
+requires-python = ">=3.11"
+dependencies = ["mcp[cli]>=1.0,<2"]
